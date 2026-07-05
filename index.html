@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Someone Special ❤️</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial,sans-serif;
+    color:white;
+    text-align:center;
+}
+.box{
+    background:rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>💌 Ek Secret Hai...</h1>
+    <p>Promise karo gussa nahi karogi?</p>
+    <button onclick="next()">Promise ❤️</button>
+</div>
+
+<script>
+function next(){
+document.body.innerHTML=`
+<div style="display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;background:#111;color:white;font-family:Arial;text-align:center;">
+<h1>Loading Secret... ❤️</h1>
+<h2 id="count">3</h2>
+</div>`;
+
+let i=3;
+let timer=setInterval(()=>{
+i--;
+document.getElementById("count").innerHTML=i;
+if(i==0){
+clearInterval(timer);
+document.body.innerHTML=`
+<div style="display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;background:#ff4d6d;color:white;font-family:Arial;text-align:center;">
+<h1>😂 Bas Dara Raha Tha!</h1>
+<h2>Actually...</h2>
+<h1>I Love You So Much ❤️</h1>
+<p>Tum meri smile ki wajah ho. 😊</p>
+<h2>Will you always stay with me? 💍❤️</h2>
+</div>`;
+}
+},1000);
+}
+</script>
+
+</body>
+</html>
